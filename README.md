@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050505,45:141414,100:292929&text=@minji&fontColor=FFFFFF&fontSize=66&fontAlignY=39&desc=%20CODE%20%20%E2%80%A2%20%20CREATE%20%20%E2%80%A2%20%20LEARN&descSize=12&descAlignY=61&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050505,45:141414,100:292929&text=@minji&fontColor=FFFFFF&fontSize=66&fontAlignY=39&desc=%20DEVELOPMENT%20%20%E2%80%A2%20%20DESIGN%20%20%E2%80%A2%20%20LEARNING&descSize=12&descAlignY=61&animation=fadeIn" />
 
 <br/>
 
-<a href="https://github.com/arknmirzy"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Mirza.;I+turn+ideas+into+digital+experiences.;Design.+Code.+Experiment.+Repeat.;Building+something+better+every+day." alt="Hey, I'm Mirza — animated introduction" /></a>
+<a href="https://github.com/arknmirzy"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Mirza.;Student+developer.;Web+development+and+interface+design.;Currently+learning+and+building+projects." alt="Hey, I'm Mirza — animated introduction" /></a>
 
 <br/><br/>
 
@@ -38,17 +38,17 @@
 <tr>
 <td width="58%" valign="top">
 
-### Hey, I'm **Mirza**.
+### I'm **Mirza**, a student developer.
 
-A student and developer who enjoys turning ideas into useful, thoughtful digital experiences.
+I’m interested in web development and building practical projects.
 
-I'm exploring the intersection of **web development, interface design, Linux, and AI-assisted workflows**. I learn by building, experimenting, and refining every detail along the way.
+My current interests include **web development, interface design, Linux, and AI tools**. Most of my learning comes from working on personal projects.
 
-- **Currently exploring** — Web development & UI
+- **Current focus** — Web development and UI
 - **Building with** — HTML, CSS, JavaScript & PHP
 - **Daily toolkit** — VS Code, Git & Figma
 - **Environments** — Arch Linux & Windows
-- **Mindset** — Stay curious. Keep building.
+- **Approach** — Learn through practice.
 
 </td>
 <td width="42%" valign="top">
@@ -58,7 +58,7 @@ I'm exploring the intersection of **web development, interface design, Linux, an
 ```js
 const mirza = {
   alias: "MINJI",
-  role: "vibe coder",
+  role: "student developer",
   focus: [
     "web development",
     "interface design",
@@ -70,7 +70,7 @@ const mirza = {
     "Python",
     "C++"
   ],
-  motto: "be nice"
+  motto: "keep learning"
 };
 ```
 
@@ -141,7 +141,7 @@ const mirza = {
         <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="View all projects" />
       </a>
       <br/><br/>
-      <sub>Explore more projects and experiments</sub>
+      <sub>More projects and repositories</sub>
     </td>
   </tr>
 </table>
@@ -176,7 +176,7 @@ const mirza = {
 
 <div align="center">
 
-### IDEAS IN. CODE OUT.
+### THANKS FOR VISITING
 
 <a href="https://github.com/arknmirzy?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" /></a>
 &nbsp;
@@ -184,7 +184,7 @@ const mirza = {
 
 <br/><br/>
 
-<code>ship fast · learn constantly · be nice</code>
+<code>student developer · web · design</code>
 
 <br/><br/>
 
