@@ -172,7 +172,7 @@ I like taking an idea from a rough concept to something people can actually use.
 
 <br/><br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=arknmirzy&bg_color=0D1117&color=FFFFFF&line=888888&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="96%" src="https://ghchart.rshah.org/888888/arknmirzy" alt="GitHub contribution activity graph" />
 
 </div>
 
