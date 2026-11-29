@@ -103,10 +103,13 @@ const mirza = {
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://openai.com/codex/"><img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/codex-white.svg" width="44" height="44" alt="Codex" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://opencode.ai/"><img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/opencode.svg" width="44" height="44" alt="OpenCode" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://claude.ai/"><img src="https://raw.githubusercontent.com/gilbarbara/logos/master/logos/claude-icon.svg" width="44" height="44" alt="Claude" /></a>
   <br/>
   <b>ANTIGRAVITY</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <b>CODEX</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>OPENCODE</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <b>CLAUDE</b>
 </p>
 
