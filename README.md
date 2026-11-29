@@ -79,7 +79,7 @@ const mirza = {
 </table>
 
 <details>
-<summary><b>A little more about my process</b> — expand</summary>
+<summary><b>A little more about my process</b></summary>
 
 I like taking an idea from a rough concept to something people can actually use. That means trying things, learning from mistakes, simplifying the experience, and polishing the small details. I'm interested in clean interfaces, practical tools, and technology that makes everyday work easier.
 
@@ -177,11 +177,10 @@ I like taking an idea from a rough concept to something people can actually use.
 </div>
 
 <details>
-<summary><b>Profile navigation guide</b> — expand</summary>
+<summary><b>Profile navigation guide</b></summary>
 
 - Use the navigation chips at the top to jump between sections.
-- Open the project cards to explore each repository.
-- Expand the dropdowns for extra notes and tools.
+- Open the project cards to explore each repository. the dropdowns for extra notes and tools.
 - Switch GitHub between light and dark themes to see the matching contribution animation.
 
 </details>
