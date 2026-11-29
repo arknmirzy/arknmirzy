@@ -79,7 +79,7 @@ const mirza = {
 </table>
 
 <details>
-<summary><b>✳ A little more about my process</b> — expand</summary>
+<summary><b>A little more about my process</b> — expand</summary>
 
 I like taking an idea from a rough concept to something people can actually use. That means trying things, learning from mistakes, simplifying the experience, and polishing the small details. I'm interested in clean interfaces, practical tools, and technology that makes everyday work easier.
 
@@ -103,7 +103,7 @@ I like taking an idea from a rough concept to something people can actually use.
 
 </div>
 
-### ✳ AI TOOLBOX
+### AI TOOLBOX
 
 <p align="center">
   <a href="https://antigravity.google/"><img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg" width="44" height="44" alt="Antigravity" /></a>
@@ -177,7 +177,7 @@ I like taking an idea from a rough concept to something people can actually use.
 </div>
 
 <details>
-<summary><b>✳ Profile navigation guide</b> — expand</summary>
+<summary><b>Profile navigation guide</b> — expand</summary>
 
 - Use the navigation chips at the top to jump between sections.
 - Open the project cards to explore each repository.
