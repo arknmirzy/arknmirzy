@@ -119,22 +119,32 @@ const mirza = {
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/arknmirzy/dompetku">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=arknmirzy&repo=dompetku&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Dompetku repository card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arknmirzy/Mirave-music"><strong>Mirave Music</strong></a>
+      <br />
+      <sub>Modern ad-free web music player for PC &amp; Mobile with YT Music, YouTube, SoundCloud, Offline Playlists &amp; Lossless Audio.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/github/v/release/arknmirzy/Mirave-music?style=flat-square&color=111111&labelColor=050505&label=RELEASE" alt="Mirave Release" />
+      <img src="https://img.shields.io/github/stars/arknmirzy/Mirave-music?style=flat-square&color=222222&labelColor=050505&label=STARS" alt="Mirave Stars" />
+      <img src="https://img.shields.io/github/last-commit/arknmirzy/Mirave-music?style=flat-square&color=222222&labelColor=050505&label=UPDATED" alt="Mirave Updated" />
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/arknmirzy/aura-music">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=arknmirzy&repo=aura-music&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Aura Music repository card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arknmirzy/dompetku"><strong>Dompetku</strong></a>
+      <br />
+      <sub>Personal finance tracker and expense management web application with clean dashboard and reporting.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/github/stars/arknmirzy/dompetku?style=flat-square&color=111111&labelColor=050505&label=STARS" alt="Dompetku Stars" />
+      <img src="https://img.shields.io/github/last-commit/arknmirzy/dompetku?style=flat-square&color=222222&labelColor=050505&label=UPDATED" alt="Dompetku Updated" />
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/arknmirzy/apel-putih">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=arknmirzy&repo=apel-putih&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Apel Putih repository card" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arknmirzy/apel-putih"><strong>Apel Putih</strong></a>
+      <br />
+      <sub>Web development project focused on clean layout, interactive interface, and responsive design.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/github/stars/arknmirzy/apel-putih?style=flat-square&color=111111&labelColor=050505&label=STARS" alt="Apel Putih Stars" />
+      <img src="https://img.shields.io/github/last-commit/arknmirzy/apel-putih?style=flat-square&color=222222&labelColor=050505&label=UPDATED" alt="Apel Putih Updated" />
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/arknmirzy?tab=repositories">
@@ -143,7 +153,6 @@ const mirza = {
     </td>
   </tr>
 </table>
-
 ---
 
 ## <a id="activity"></a>04 / CONTRIBUTION ACTIVITY
@@ -161,15 +170,26 @@ const mirza = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=arknmirzy&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arknmirzy&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages" />
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arknmirzy&theme=github_dark" alt="GitHub statistics" />
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arknmirzy&theme=github_dark" alt="Most used languages" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=arknmirzy&theme=dark&hide_border=true&background=0D1117&stroke=222222&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak Stats" />
 
 <br/><br/>
 
 <img width="96%" src="https://ghchart.rshah.org/888888/arknmirzy" alt="GitHub contribution activity graph" />
 
 </div>
-
 ---
 
 <div align="center">
