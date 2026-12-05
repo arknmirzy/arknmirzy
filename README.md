@@ -61,7 +61,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/flame.svg" width="260" alt="Monochrome flame" />
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/logo.gif" width="260" alt="Animated white logo" />
     </td>
   </tr>
 </table>
