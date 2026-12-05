@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="110" cy="110" r="102" fill="url(#glow)"/>
+  <circle cx="110" cy="110" r="82" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <!-- Monochrome Terminal / Mind Emblem -->
+  <rect x="46" y="54" width="128" height="112" rx="18" fill="#111318" stroke="#f4f4f5" stroke-width="2.5"/>
+  <line x1="46" y1="80" x2="174" y2="80" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="64" cy="67" r="3.5" fill="#f4f4f5"/>
+  <circle cx="77" cy="67" r="3.5" fill="#71717a"/>
+  <circle cx="90" cy="67" r="3.5" fill="#3f3f46"/>
+  <path d="M68 106 L86 120 L68 134" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="96" y1="134" x2="132" y2="134" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round"/>
+  <path d="M138 102 C148 102 152 110 148 118 C144 124 146 130 150 134" fill="none" stroke="#52525b" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
