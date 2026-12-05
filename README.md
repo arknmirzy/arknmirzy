@@ -80,6 +80,6 @@
 
 <br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg?v=3" alt="Mirza Contribution Graph" />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg?t=202612051906" alt="Mirza Contribution Graph" />
 
 </div>
