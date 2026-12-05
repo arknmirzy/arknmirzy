@@ -56,21 +56,13 @@
 
 ### Connect
 
-<table width="100%">
-  <tr>
-    <td align="center">
-      <br/>
+<br/>
 
 <a href="https://github.com/arknmirzy"><img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" /></a>
 &nbsp;
 <a href="https://github.com/arknmirzy?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-161b22?style=for-the-badge&logo=git&logoColor=ffffff" alt="Repositories" /></a>
 &nbsp;
 <a href="https://www.tiktok.com/@user62876668964"><img src="https://img.shields.io/badge/TIKTOK-161b22?style=for-the-badge&logo=tiktok&logoColor=ffffff" alt="TikTok" /></a>
-
-      <br/><br/>
-    </td>
-  </tr>
-</table>
 
 </div>
 
@@ -88,12 +80,6 @@
 
 <br/>
 
-<table width="100%">
-  <tr>
-    <td align="center">
-      <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg?t=202612051906" alt="Mirza Contribution Graph" />
-    </td>
-  </tr>
-</table>
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg?t=202612051906" alt="Mirza Contribution Graph" />
 
 </div>
