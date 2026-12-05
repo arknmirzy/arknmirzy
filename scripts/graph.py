@@ -29,4 +29,17 @@ def render(days):
 
 if __name__ == "__main__":
     os.makedirs("dist", exist_ok=True)
-    open("dist/activity.svg", "w").write(render(fetch()))
+    days = fetch()
+    if any(c for _, c in days):
+        svg = render(days)
+    else:
+        # data kosong: pertahankan grafik terakhir yang berisi
+        url = "https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg"
+        try:
+            svg = urllib.request.urlopen(url, timeout=60).read().decode()
+        except OSError:
+            svg = ""
+        if not any(f'text-anchor="end">{v}<' in svg for v in range(5, 1000)):
+            svg = open("assets/activity-cadangan.svg").read()
+        print("::warning::Data kontribusi kosong, memakai grafik terakhir")
+    open("dist/activity.svg", "w").write(svg)
