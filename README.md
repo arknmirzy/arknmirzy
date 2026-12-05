@@ -24,19 +24,24 @@
 
 ### Top Projects (built to ship real utility)
 
-<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/projects-card.gif" alt="Top projects: Mirave Music, Mirave Drop, Dompetku, Apel Putih" />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/bunga.gif" alt="Monochrome spider lily animation" />
 
-<div align="center">
-
+<p>
 <a href="https://github.com/arknmirzy/Mirave-music"><img src="https://img.shields.io/badge/MIRAVE_MUSIC-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Mirave Music" /></a>
-&nbsp;
+&nbsp; Ad-free web music player for PC &amp; Mobile with multi-engine streaming, offline FLAC/playlists, and synced lyrics.
+</p>
+<p>
 <a href="https://github.com/arknmirzy/Mirave-Drop"><img src="https://img.shields.io/badge/MIRAVE_DROP-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Mirave Drop" /></a>
-&nbsp;
+&nbsp; Instant local Wi-Fi file, media, and clipboard transfer between mobile &amp; PC with zero compression.
+</p>
+<p>
 <a href="https://github.com/arknmirzy/dompetku"><img src="https://img.shields.io/badge/DOMPETKU-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Dompetku" /></a>
-&nbsp;
+&nbsp; Personal finance tracker and expense management web app with clean reporting.
+</p>
+<p>
 <a href="https://github.com/arknmirzy/apel-putih"><img src="https://img.shields.io/badge/APEL_PUTIH-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Apel Putih" /></a>
-
-</div>
+&nbsp; Responsive web development project focused on clean layout and interactive UI.
+</p>
 
 <br/>
 
