@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/arknmirzy">
-  <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/banner.svg" alt="Mirza (@minji) banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/banner.gif" alt="Mirza (@minji) banner" />
 </a>
 
 <br/><br/>
