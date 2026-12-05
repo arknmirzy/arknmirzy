@@ -42,7 +42,7 @@
 
 <table width="100%">
   <tr>
-    <td width="70%" valign="middle">
+    <td width="62%" valign="middle">
       <p>
         <a href="https://github.com/arknmirzy/Mirave-music"><img src="https://img.shields.io/badge/MIRAVE_MUSIC-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Mirave Music" /></a>
         &nbsp; Ad-free web music player for PC &amp; Mobile with multi-engine streaming, offline FLAC/playlists, and synced lyrics.
@@ -60,8 +60,8 @@
         &nbsp; Responsive web development project focused on clean layout and interactive UI.
       </p>
     </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/flame.svg" width="150" alt="Monochrome flame" />
+    <td width="38%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/flame.svg" width="260" alt="Monochrome flame" />
     </td>
   </tr>
 </table>
@@ -96,6 +96,6 @@
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arknmirzy&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=Mirza's%20Contribution%20Graph" alt="Mirza Contribution Graph" />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg" alt="Mirza Contribution Graph" />
 
 </div>

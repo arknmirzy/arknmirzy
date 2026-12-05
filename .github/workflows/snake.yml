@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -24,6 +26,11 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23000000&color_dots=%23F0F0F0,%23D0D0D0,%23A0A0A0,%23606060,%23202020
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23FFFFFF&color_dots=%231A1A1A,%23404040,%23707070,%23A0A0A0,%23D0D0D0
+
+      - name: Generate activity graph
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/graph.py
 
       - name: Publish animation to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
