@@ -119,32 +119,29 @@ const mirza = {
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/arknmirzy/dompetku">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arknmirzy&repo=dompetku&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Dompetku project card" />
-      </a>
+    <td width="33.33%" align="center" valign="top">
+      <h3>DOMPETKU</h3>
+      <p>Personal finance management project.</p>
+      <a href="https://github.com/arknmirzy/dompetku">VIEW PROJECT ↗</a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/arknmirzy/aura-music">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arknmirzy&repo=aura-music&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Aura Music project card" />
-      </a>
+    <td width="33.33%" align="center" valign="top">
+      <h3>AURA MUSIC</h3>
+      <p>Music player project.</p>
+      <a href="https://github.com/arknmirzy/aura-music">VIEW PROJECT ↗</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/arknmirzy/apel-putih">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=arknmirzy&repo=apel-putih&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Apel Putih project card" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/arknmirzy?tab=repositories">
-        <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="View all projects" />
-      </a>
-      <br/><br/>
-      <sub>More projects and repositories</sub>
+    <td width="33.33%" align="center" valign="top">
+      <h3>APEL PUTIH</h3>
+      <p>Personal project.</p>
+      <a href="https://github.com/arknmirzy/apel-putih">VIEW PROJECT ↗</a>
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <a href="https://github.com/arknmirzy?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="View all projects" />
+  </a>
+</div>
 
 ---
 
