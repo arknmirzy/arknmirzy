@@ -45,7 +45,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/logo.gif" width="260" alt="Animated white logo" />
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/bunga.gif" width="320" alt="Monochrome spider lily animation" />
     </td>
   </tr>
 </table>
