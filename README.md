@@ -83,7 +83,7 @@ Most of my craft comes from shipping real personal projects across <b>JavaScript
 
 > Code is never finished. It only becomes slightly less terrible over time.
 >
-> Every commit is a small step forward — learn by building, ship what works, refine what matters.
+> Adapt or be adapted
 
 <br/>
 
