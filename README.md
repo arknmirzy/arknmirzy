@@ -21,7 +21,7 @@
 <table width="100%">
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/mata.gif" width="260" alt="Animated monochrome eye" />
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about.jpg" width="300" alt="Monochrome anime portrait" />
     </td>
     <td width="66%" valign="middle">
       <h4>Hey there! I'm Mirza.</h4>
