@@ -96,6 +96,6 @@
 
 <br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg" alt="Mirza Contribution Graph" />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg?v=2" alt="Mirza Contribution Graph" />
 
 </div>
