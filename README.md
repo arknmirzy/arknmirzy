@@ -18,7 +18,7 @@
 
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-card.png" alt="Hey there! I'm Mirza. A student developer focused on building clean, practical web apps and thoughtful user interfaces, working with JavaScript, Node.js, HTML/CSS, PHP, and Python." />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-card.gif" alt="Hey there! I'm Mirza. A student developer focused on building clean, practical web apps and thoughtful user interfaces, working with JavaScript, Node.js, HTML/CSS, PHP, and Python." />
 
 <br/>
 
