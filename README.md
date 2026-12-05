@@ -45,7 +45,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/kupu.gif?v=2" width="300" alt="Monochrome butterfly animation" />
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/kupu.gif?v=3" width="300" alt="Monochrome butterfly animation" />
     </td>
   </tr>
 </table>
