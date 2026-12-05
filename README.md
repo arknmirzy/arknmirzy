@@ -21,7 +21,7 @@
 <table width="100%">
   <tr>
     <td width="34%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-art.svg" width="170" alt="Mirza monochrome emblem" />
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-heart.png" width="170" alt="Mirza monochrome emblem" />
     </td>
     <td width="66%" valign="middle">
       <h4>Hey there! I'm Mirza.</h4>
