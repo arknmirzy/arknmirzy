@@ -18,7 +18,23 @@
 
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-card.gif" alt="Hey there! I'm Mirza. A student developer focused on building clean, practical web apps and thoughtful user interfaces, working with JavaScript, Node.js, HTML/CSS, PHP, and Python." />
+<table width="100%">
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about.gif" width="100%" alt="Monochrome anime portrait animation" />
+    </td>
+    <td width="66%" valign="middle">
+      <h4>Hey there! I'm Mirza.</h4>
+      <p>
+        I'm a student developer focused on building clean, practical web apps and thoughtful user interfaces.
+        Most of my craft comes from shipping real personal projects across <b>JavaScript, Node.js, HTML/CSS, PHP, and Python</b> — running daily on Arch Linux and Windows.
+      </p>
+      <p>
+        <sub><b>Toolkit:</b> VS Code · Git · Figma · Express · PWA · IndexedDB</sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
