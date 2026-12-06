@@ -18,18 +18,7 @@
 
 </div>
 
-<img align="left" width="34%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about.gif" alt="Monochrome anime portrait animation" />
-
-<h4>Hey there! I'm Mirza.</h4>
-<p>
-  I'm a student developer focused on building clean, practical web apps and thoughtful user interfaces.
-  Most of my craft comes from shipping real personal projects across <b>JavaScript, Node.js, HTML/CSS, PHP, and Python</b> — running daily on Arch Linux and Windows.
-</p>
-<p>
-  <sub><b>Toolkit:</b> VS Code · Git · Figma · Express · PWA · IndexedDB</sub>
-</p>
-
-<br clear="left" />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-card.svg" alt="Hey there! I'm Mirza. A student developer focused on building clean, practical web apps and thoughtful user interfaces." />
 
 <br/>
 
