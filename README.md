@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://github.com/arknmirzy">
-  <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/banner-live.gif" alt="Mirza (@minji) banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/banner-mirzy.gif" alt="Mirzy (@minji) banner" />
 </a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/github/stars/arknmirzy?style=for-the-badge&color=161b22&labelColor=0d1117&logo=github&logoColor=ffffff&label=STARS" alt="Total Stars" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/arknmirzy?style=for-the-badge&color=161b22&labelColor=0d1117&logo=github&logoColor=ffffff&label=FOLLOWERS" alt="Followers" />
+<img src="https://img.shields.io/github/followers/arknmirzy?style=for-the-badge&color=161b22&labelColor=0d1117&logo=github&logoColor=ffffff&label=FOLLOWERS&cacheSeconds=3600" alt="Followers" />
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=arknmirzy&style=for-the-badge&color=161b22&label=VIEWS" alt="Profile Views" />
 
