@@ -36,12 +36,12 @@
         &nbsp; Instant local Wi-Fi file, media, and clipboard transfer between mobile &amp; PC with zero compression.
       </p>
       <p>
-        <a href="https://github.com/arknmirzy/dompetku"><img src="https://img.shields.io/badge/DOMPETKU-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Dompetku" /></a>
-        &nbsp; Personal finance tracker and expense management web app with clean reporting.
+        <a href="https://github.com/arknmirzy/Mirave-Partner"><img src="https://img.shields.io/badge/MIRAVE_PARTNER-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Mirave Partner" /></a>
+        &nbsp; Interactive 3D VRM desktop AI companion with local LLMs (Ollama), neural voice synthesis, and hands-free voice chat.
       </p>
       <p>
-        <a href="https://github.com/arknmirzy/apel-putih"><img src="https://img.shields.io/badge/APEL_PUTIH-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Apel Putih" /></a>
-        &nbsp; Responsive web development project focused on clean layout and interactive UI.
+        <a href="https://github.com/arknmirzy/Mirave-Tools"><img src="https://img.shields.io/badge/MIRAVE_TOOLS-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Mirave Tools" /></a>
+        &nbsp; Ad-free all-in-one local utility suite for media, image &amp; PDF conversion, QR codes, dev tools, and downloads.
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
