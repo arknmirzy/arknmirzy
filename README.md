@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://github.com/arknmirzy">
-  <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/banner-live.gif" alt="Mirza (@minji) banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/banner-mirzy.gif" alt="Mirzy (@minji) banner" />
 </a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/github/stars/arknmirzy?style=for-the-badge&color=161b22&labelColor=0d1117&logo=github&logoColor=ffffff&label=STARS" alt="Total Stars" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/arknmirzy?style=for-the-badge&color=161b22&labelColor=0d1117&logo=github&logoColor=ffffff&label=FOLLOWERS" alt="Followers" />
+<img src="https://img.shields.io/github/followers/arknmirzy?style=for-the-badge&color=161b22&labelColor=0d1117&logo=github&logoColor=ffffff&label=FOLLOWERS&cacheSeconds=3600" alt="Followers" />
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=arknmirzy&style=for-the-badge&color=161b22&label=VIEWS" alt="Profile Views" />
 
@@ -18,23 +18,7 @@
 
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="34%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-heart.png" width="170" alt="Mirza monochrome emblem" />
-    </td>
-    <td width="66%" valign="middle">
-      <h4>Hey there! I'm Mirza.</h4>
-      <p>
-        I'm a student developer focused on building clean, practical web apps and thoughtful user interfaces.
-        Most of my craft comes from shipping real personal projects across <b>JavaScript, Node.js, HTML/CSS, PHP, and Python</b> — running daily on Arch Linux and Windows.
-      </p>
-      <p>
-        <sub><b>Toolkit:</b> VS Code · Git · Figma · Express · PWA · IndexedDB</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/about-card.svg" alt="Hey there! I'm Mirza. A student developer focused on building clean, practical web apps and thoughtful user interfaces." />
 
 <br/>
 
@@ -42,7 +26,7 @@
 
 <table width="100%">
   <tr>
-    <td width="70%" valign="middle">
+    <td width="62%" valign="middle">
       <p>
         <a href="https://github.com/arknmirzy/Mirave-music"><img src="https://img.shields.io/badge/MIRAVE_MUSIC-161b22?style=for-the-badge&logo=github&logoColor=ffffff" alt="Mirave Music" /></a>
         &nbsp; Ad-free web music player for PC &amp; Mobile with multi-engine streaming, offline FLAC/playlists, and synced lyrics.
@@ -60,8 +44,8 @@
         &nbsp; Responsive web development project focused on clean layout and interactive UI.
       </p>
     </td>
-    <td width="30%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/flame.svg" width="150" alt="Monochrome flame" />
+    <td width="38%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/main/assets/kupu.webp" width="300" alt="Monochrome butterfly animation" />
     </td>
   </tr>
 </table>
@@ -86,7 +70,7 @@
 
 > Code is never finished. It only becomes slightly less terrible over time.
 >
-> Every commit is a small step forward — learn by building, ship what works, refine what matters.
+> Adapt or be adapted
 
 <br/>
 
@@ -96,6 +80,6 @@
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arknmirzy&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&custom_title=Mirza's%20Contribution%20Graph" alt="Mirza Contribution Graph" />
+<img width="100%" src="https://raw.githubusercontent.com/arknmirzy/arknmirzy/output/activity.svg?t=202612051906" alt="Mirza Contribution Graph" />
 
 </div>
